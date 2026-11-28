@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:50:09+00:00",
+  "generated_at": "2026-11-28T20:03:38+00:00",
   "jobs": [
     {
       "id": "099ab9b25d9ec2f3ff89",
@@ -28652,7 +28652,7 @@
       "application_url": "https://himalayas.app/companies/triangulate-digital/jobs/paid-media-operator-b2b-saas-remote-full-time-contract?utm_source=api",
       "published_at": "2026-10-29T13:40:05+00:00",
       "last_verified_at": "2026-11-28T07:50:08+00:00",
-      "status": "active",
+      "status": "inactive",
       "source_credit": "Himalayas",
       "source_credit_url": "https://himalayas.app/companies/triangulate-digital/jobs/paid-media-operator-b2b-saas-remote-full-time-contract?utm_source=api",
       "expiry_date": "2026-11-28T08:52:19+00:00",
@@ -29064,7 +29064,7 @@
   "sources": [
     {
       "source": "himalayas:egypt-worldwide",
-      "status": "ok",
+      "status": "cached",
       "jobs": 60,
       "verified_at": "2026-11-28T07:50:09+00:00"
     }
