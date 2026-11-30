@@ -267,3 +267,7 @@ A future enterprise version can add verified repository/CI ingestion, ownership 
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 This authorship notice does not replace a software license or override the licenses, trademarks, or rights of third-party projects, dependencies, fonts, or sample assets.
+
+---
+
+**Ownership certificate:** [ZOP-2026-009](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-009) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
