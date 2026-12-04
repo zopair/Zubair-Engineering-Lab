@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:56:29+00:00",
+  "generated_at": "2026-12-04T20:51:31+00:00",
   "jobs": [
     {
       "id": "aa7ea8bf7db4e677e560",
@@ -44561,7 +44561,7 @@
   "sources": [
     {
       "source": "himalayas:egypt-worldwide",
-      "status": "ok",
+      "status": "cached",
       "jobs": 60,
       "verified_at": "2026-12-04T07:56:29+00:00"
     }
