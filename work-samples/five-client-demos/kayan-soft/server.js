@@ -7,6 +7,8 @@ const crypto = require('crypto');
 const ExcelJS = require('exceljs');
 
 const PORT = process.env.PORT || 3000;
+// Local-only by default: demo credentials must never be exposed on a network.
+const HOST = process.env.HOST || '127.0.0.1';
 const DATA_DIR = path.join(__dirname, 'data');
 const STORE = process.env.STORE_FILE || path.join(DATA_DIR, 'store.json');
 const PUBLIC = path.join(__dirname, 'public');
@@ -146,4 +148,4 @@ function createServer() {
   });
 }
 module.exports = { createServer };
-if (require.main === module) createServer().listen(PORT, () => console.log('Kayan Soft running: http://localhost:' + PORT + '  (admin/admin123, staff/staff123 - change them, see README)'));
+if (require.main === module) createServer().listen(PORT, HOST, () => console.log('Kayan Soft running: http://' + HOST + ':' + PORT + ' (change demo passwords before network access; see README)'));
