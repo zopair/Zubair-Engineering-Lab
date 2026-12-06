@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>متجر بلس | لوحة المبيعات</title>
+<style>
+:root{--ink:#17212b;--muted:#687787;--line:#dce3e9;--paper:#f4f7fa;--brand:#173f5f;--bad:#b42318}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Segoe UI",Tahoma,sans-serif}[hidden]{display:none!important}
+header{background:var(--brand);color:#fff;padding:16px max(16px,calc((100% - 1100px)/2))}header h1{margin:0;font-size:1.4rem}header p{margin:4px 0 0;color:#d9e8f2}
+main{max-width:1100px;margin:16px auto;padding:0 16px 40px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 4px 18px #193b5010}
+.drop{border:2px dashed #9db4c6;text-align:center;padding:22px}.drop.over{background:#eaf3fa}.btn{border:0;border-radius:10px;padding:11px 16px;background:var(--brand);color:#fff;font:inherit;cursor:pointer;min-height:44px}.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.banner{background:#fff4d6;border:1px solid #e6c86a;border-radius:10px;padding:10px 14px;margin:12px 0}.report{background:#fdecea;border:1px solid #f3b7b1;border-radius:10px;padding:10px 14px;margin:12px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}.kpi b{display:block;font-size:1.5rem}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px}.chart{position:relative;height:300px}
+select{font:inherit;padding:6px;border-radius:8px;border:1px solid #bdc9d3}label.opt{display:inline-flex;gap:6px;align-items:center;margin:6px 12px 0 0}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600}ol{padding-inline-start:22px}code{background:#eef2f6;padding:1px 6px;border-radius:5px;direction:ltr;unicode-bidi:embed}
+</style></head><body>
+<header><h1>متجر بلس: لوحة المبيعات</h1><p>ارفع ملف المبيعات (CSV) وشاهد النتيجة فوراً. المعالجة داخل متصفحك فقط.</p></header>
+<main>
+<div class="card drop" id="drop"><p><strong>اسحب ملف CSV هنا</strong> أو</p>
+<input type="file" id="file" accept=".csv,.txt,text/csv" hidden><button class="btn" id="pick">اختيار ملف</button> <button class="btn ghost" id="sample">عرض بيانات تجريبية</button>
+<p class="muted">الأعمدة: التاريخ، المنتج، المدينة، المبلغ، المرتجع (اختياري). يقبل الفاصلة أو الفاصلة المنقوطة، أرقاماً عربية، تواريخ مثل 05/01/2026 أو 2026-01-05 أو رقم إكسل، ونعم/لا/yes/no/1/0 للمرتجع.</p>
+<label class="opt"><input type="checkbox" id="dayFirst" checked> التاريخ بصيغة يوم/شهر/سنة (مصر)</label></div>
+<div id="status"></div>
+<div id="dash" hidden>
+<div class="kpis" id="kpis"></div>
+<div class="grid">
+<div class="card"><h3>المبيعات الشهرية</h3><div class="chart"><canvas id="cMonthly" role="img" aria-label="المبيعات الشهرية"></canvas></div></div>
+<div class="card"><h3>أعلى المنتجات <select id="topN" aria-label="عدد المنتجات"><option>5</option><option>10</option></select></h3><div class="chart"><canvas id="cTop" role="img" aria-label="أعلى المنتجات"></canvas></div></div>
+<div class="card"><h3>نسبة المرتجع شهرياً</h3><div class="chart"><canvas id="cReturn" role="img" aria-label="نسبة المرتجع"></canvas></div></div>
+<div class="card"><h3>أداء المدن</h3><div class="chart"><canvas id="cCity" role="img" aria-label="أداء المدن"></canvas></div></div>
+</div></div>
+<details class="card"><summary>طريقة تحديث اللوحة</summary><ol>
+<li>صدّر ملف المبيعات الجديد من متجرك أو من Excel بصيغة CSV.</li><li>افتح هذه الصفحة واسحب الملف عليها (أو «اختيار ملف»). تتحدث كل الرسوم فوراً.</li><li>تظهر أعلى الصفحة أي صفوف تم تجاهلها مع رقم السطر والسبب. صحّحها في الملف وارفعه مرة ثانية.</li></ol>
+<p class="muted">آخر ملف يُحفظ على نفس المتصفح فقط ويفتح تلقائياً عند الدخول. لا يُرسل أي ملف لأي خادم.</p>
+<p>بديل Looker Studio: ارفع نفس الملف إلى Google Sheets، ثم أنشئ تقريراً جديداً في Looker Studio واربطه بالورقة. التحديث يصير بمجرد لصق البيانات الجديدة في الورقة. هذا الربط غير مبني هنا ويحتاج حساب Google الخاص بالعميل.</p></details>
+</main>
+<script src="vendor/chart.umd.js"></script><script src="parse.js"></script><script src="app.js"></script></body></html>

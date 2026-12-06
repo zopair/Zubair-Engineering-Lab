@@ -1,0 +1,14 @@
+const assert = require('assert'); const P = require('./parse.js'); const fs = require('fs');
+assert.strictEqual(P.parseDate('05/01/2026', true), '2026-01-05');
+assert.strictEqual(P.parseDate('05/01/2026', false), '2026-05-01');
+assert.strictEqual(P.parseDate('٢٠٢٦-٠٣-٠٤'), '2026-03-04');
+assert.strictEqual(P.parseDate('46100'), '2026-03-19');
+assert.strictEqual(P.parseDate('31/13/2026'), null);
+assert.strictEqual(P.parseAmount('1,250.50'), 1250.5); assert.strictEqual(P.parseAmount('٩٨٠'), 980); assert.strictEqual(P.parseAmount('640 ج.م'), 640); assert.strictEqual(P.parseAmount('1,250'), 1250); assert.strictEqual(P.parseAmount('12,5'), 12.5); assert.strictEqual(P.parseAmount('abc'), null);
+['نعم', 'Yes', 'Y', '1', 'true'].forEach(x => assert.strictEqual(P.parseBool(x), true)); ['لا', 'no', '0', 'false', ''].forEach(x => assert.strictEqual(P.parseBool(x), false)); assert.strictEqual(P.parseBool('maybe'), null);
+const m = P.parseSales(fs.readFileSync('sample-messy.csv', 'utf8'));
+assert.strictEqual(m.report.total, 7); assert.strictEqual(m.report.accepted, 4); assert.strictEqual(m.report.rejected.length, 3, JSON.stringify(m.report.rejected));
+assert.strictEqual(m.rows.filter(r => r.returned).length, 2);
+const s = P.parseSales(fs.readFileSync('sample-sales.csv', 'utf8')); assert.strictEqual(s.report.accepted, 900);
+assert.deepStrictEqual(P.parseSales('a,b\n1,2').report.missingColumns.length, 4);
+console.log('parser tests passed; messy:', JSON.stringify(m.report));

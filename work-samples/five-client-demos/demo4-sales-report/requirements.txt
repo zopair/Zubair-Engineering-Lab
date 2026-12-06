@@ -1,0 +1,4 @@
+matplotlib>=3.7,<4
+reportlab>=3.6,<4
+arabic-reshaper>=3.0,<4
+python-bidi>=0.4,<1
