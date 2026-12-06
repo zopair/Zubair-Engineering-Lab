@@ -8,13 +8,13 @@ Arabic-first portfolio of five business workflow proof-of-concepts. This folder 
 
 | Project | Purpose | Runtime |
 |---|---|---|
-| كيان سوفت | Orders, inventory, staff/admin workflow and Excel export | Node.js 18+, local HTTP server |
-| متجر بلس | Sales dashboard and messy CSV parsing | Browser, local files |
-| تنظيف بيانات العملاء | Merge, normalize, deduplicate and export Excel | Python 3.9+ |
-| تحليل مبيعات متجر الملابس | 12-month analysis and Arabic PDF report | Python 3.9+ |
-| مصنّف تذاكر الدعم | Arabic TF-IDF + logistic-regression ticket classification | Python 3.9+ |
+| [كيان سوفت](./kayan-soft/) | Orders, inventory, staff/admin workflow and Excel export | Node.js 18+, local HTTP server |
+| [متجر بلس](./matgar-plus/) | Sales dashboard and messy CSV parsing | Browser, local files |
+| [تنظيف بيانات العملاء](./demo3-customer-cleaner/) | Merge, normalize, deduplicate and export Excel | Python 3.9+ |
+| [تحليل مبيعات متجر الملابس](./demo4-sales-report/) | 12-month analysis and Arabic PDF report | Python 3.9+ |
+| [مصنّف تذاكر الدعم](./demo5-ticket-classifier/) | Arabic TF-IDF + logistic-regression ticket classification | Python 3.9+ |
 
-Open each project README for exact setup and test commands. The independent projects are not all serverless: Kayan Soft runs a local Node.js server, while the other tools run locally in the browser or Python. No paid API or hosted service is required.
+Open each project README for exact setup and test commands. Step-by-step run guide with the exact commands, ports and expected output, written from running each demo: [RUNNING.md](./RUNNING.md) (Arabic). The independent projects are not all serverless: Kayan Soft runs a local Node.js server, while the other tools run locally in the browser or Python. No paid API or hosted service is required.
 
 ## Data and limitations
 
