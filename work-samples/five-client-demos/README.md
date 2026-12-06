@@ -20,6 +20,18 @@ Arabic-first, mobile-friendly, zero-server demonstrations for five common client
 | Clothing analysis | Product revenue/cost/profit, peak month, slowest quantity, print-to-PDF | Profit uses supplied revenue minus cost; seasonality needs a full valid 12-month dataset |
 | Support triage | Keyword baseline, suggested first response, CSV-labelled evaluation | This is not a trained ML model; no training pipeline or model-quality claim |
 
+## Full projects in this folder
+
+Each demo below is a self-contained project in its own folder, with code, synthetic sample data and verification tests. Open the folder for its own README and run steps.
+
+| Project | What it does | Folder |
+|---|---|---|
+| كيان سوفت — Orders & stock | Node.js order and inventory panel with admin/staff roles, low-stock alerts and Excel export | [kayan-soft](./kayan-soft/) |
+| متجر بلس — Sales dashboard | Local sales dashboard that reads messy CSV (mixed separators, dates, Arabic numerals) and charts totals and returns | [matgar-plus](./matgar-plus/) |
+| تنظيف بيانات العملاء — Customer cleaner | Python tool that merges customer lists, normalizes phones and cities, removes duplicates and writes one Excel file | [demo3-customer-cleaner](./demo3-customer-cleaner/) |
+| تحليل مبيعات 12 شهرًا — Sales analysis | Python analysis producing a 5-page Arabic PDF report with charts, seasonality, profit and slow-moving stock | [demo4-sales-report](./demo4-sales-report/) |
+| مصنّف تذاكر الدعم — Ticket classifier | Locally trained TF-IDF + logistic-regression classifier over six categories, with confidence and hand-off to a human | [demo5-ticket-classifier](./demo5-ticket-classifier/) |
+
 ## CSV templates
 
 - Sales: `date,product,city,amount,returned`
