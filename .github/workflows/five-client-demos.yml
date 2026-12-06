@@ -1,0 +1,66 @@
+name: Five business demos CI
+
+on:
+  pull_request:
+    paths:
+      - "work-samples/five-client-demos/**"
+      - ".github/workflows/five-client-demos.yml"
+  push:
+    branches: [work/five-client-ready-demos]
+    paths:
+      - "work-samples/five-client-demos/**"
+      - ".github/workflows/five-client-demos.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: work-samples/five-client-demos/kayan-soft/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install system PDF and font tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils fonts-dejavu-core
+      - name: Verify Kayan Soft API
+        working-directory: work-samples/five-client-demos/kayan-soft
+        run: |
+          npm ci
+          npm test
+      - name: Verify Matgar Plus CSV parser
+        working-directory: work-samples/five-client-demos/matgar-plus
+        run: node test.js
+      - name: Verify browser overview
+        working-directory: work-samples/five-client-demos
+        run: python -m unittest discover -s tests -v
+      - name: Verify customer cleaner
+        working-directory: work-samples/five-client-demos/demo3-customer-cleaner
+        run: |
+          python -m pip install -r requirements.txt
+          python generate_sample_data.py
+          python clean_customers.py
+          python verify_demo3.py
+      - name: Verify clothing sales report
+        working-directory: work-samples/five-client-demos/demo4-sales-report
+        run: |
+          python -m pip install -r requirements.txt
+          python generate_sample_sales.py
+          python analyze_sales.py
+          python verify_demo4.py
+      - name: Verify support ticket classifier
+        working-directory: work-samples/five-client-demos/demo5-ticket-classifier
+        run: |
+          python -m pip install -r requirements.txt
+          python generate_sample_tickets.py
+          python train_classifier.py
+          python verify_demo5.py

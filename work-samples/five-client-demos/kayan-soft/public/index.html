@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كيان سوفت | الطلبات والمخزون</title><link rel="stylesheet" href="style.css"></head><body>
+<section id="login" class="login"><form id="loginForm" class="box"><h1>كيان سوفت</h1><p class="muted">تسجيل الدخول</p>
+<label for="u">اسم المستخدم</label><input id="u" autocomplete="username" required>
+<label for="p">كلمة المرور</label><input id="p" type="password" autocomplete="current-password" required>
+<div id="loginErr" class="err" role="alert"></div><button class="btn" type="submit">دخول</button></form></section>
+<div id="app" hidden>
+<header class="bar"><strong>كيان سوفت</strong><span id="who" class="muted"></span><button class="btn ghost" id="logout">خروج</button></header>
+<nav class="tabs"><button data-tab="orders" class="active">الطلبات</button><button data-tab="inventory">المخزون</button></nav>
+<div id="alerts" role="status"></div><div id="msg" class="toast" role="alert" hidden></div>
+<main>
+<section id="orders" class="panel active"><h2>الطلبات</h2>
+<form id="orderForm" class="card"><h3>طلب جديد</h3><div class="row"><div><label for="cust">اسم العميل</label><input id="cust" required maxlength="100"></div></div>
+<div id="lines"></div><div class="actions"><button type="button" class="btn ghost" id="addLine">+ صنف</button><button class="btn" type="submit">حفظ الطلب</button></div></form>
+<div class="actions"><button class="btn" id="export" hidden>تصدير Excel (xlsx)</button></div>
+<div id="ordersList" class="list"></div></section>
+<section id="inventory" class="panel"><h2>المخزون</h2><p class="muted" id="invNote"></p><div id="invList" class="list"></div>
+<form id="prodForm" class="card" hidden><h3>إضافة صنف</h3><div class="row"><div><label for="pn">الاسم</label><input id="pn" required maxlength="100"></div><div><label for="pq">الكمية</label><input id="pq" type="number" min="0" required></div><div><label for="pm">حد إعادة الطلب</label><input id="pm" type="number" min="0" required></div></div><button class="btn" type="submit">إضافة</button></form></section>
+</main></div><script src="app.js"></script></body></html>

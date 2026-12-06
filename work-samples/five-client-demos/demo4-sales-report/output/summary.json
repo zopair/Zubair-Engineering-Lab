@@ -1,0 +1,253 @@
+{
+  "period": {
+    "start": "2025-12-01",
+    "end": "2026-11-28",
+    "months": 12
+  },
+  "totals": {
+    "net_revenue": 11605846.3,
+    "gross_profit": 5914860.3,
+    "margin": 0.5096,
+    "orders": 10181,
+    "units": 17701,
+    "aov": 1139.95,
+    "returns_value": 674437.35,
+    "return_rate": 0.0549
+  },
+  "peak_months": [
+    {
+      "month": "فبراير 2026",
+      "revenue": 1372646.0,
+      "profit": 704413.0
+    },
+    {
+      "month": "أكتوبر 2026",
+      "revenue": 1248683.0,
+      "profit": 644522.0
+    },
+    {
+      "month": "ديسمبر 2025",
+      "revenue": 1161700.0,
+      "profit": 593382.0
+    }
+  ],
+  "top_products": [
+    {
+      "sku": "DR-401",
+      "name": "فستان سواريه",
+      "profit": 624585.0,
+      "revenue": 1173705.0,
+      "units": 704
+    },
+    {
+      "sku": "JK-502",
+      "name": "جاكيت شتوي",
+      "profit": 457813.55,
+      "revenue": 1064293.55,
+      "units": 798
+    },
+    {
+      "sku": "JK-501",
+      "name": "جاكيت جينز",
+      "profit": 394122.5,
+      "revenue": 764362.5,
+      "units": 712
+    },
+    {
+      "sku": "AB-601",
+      "name": "عباية سادة",
+      "profit": 344592.35,
+      "revenue": 632632.35,
+      "units": 758
+    },
+    {
+      "sku": "JN-304",
+      "name": "بنطلون كارغو",
+      "profit": 299549.95,
+      "revenue": 549344.95,
+      "units": 819
+    },
+    {
+      "sku": "DR-403",
+      "name": "فستان صيفي",
+      "profit": 297341.25,
+      "revenue": 552321.25,
+      "units": 671
+    },
+    {
+      "sku": "DR-402",
+      "name": "فستان كاجوال",
+      "profit": 248070.05,
+      "revenue": 471930.05,
+      "units": 533
+    },
+    {
+      "sku": "SH-203",
+      "name": "قميص مقلم",
+      "profit": 233033.7,
+      "revenue": 437273.7,
+      "units": 888
+    },
+    {
+      "sku": "JN-303",
+      "name": "بنطلون قماش",
+      "profit": 215170.9,
+      "revenue": 398160.9,
+      "units": 631
+    },
+    {
+      "sku": "DR-405",
+      "name": "فستان سهرة",
+      "profit": 205403.5,
+      "revenue": 397303.5,
+      "units": 202
+    }
+  ],
+  "dead_stock": [
+    {
+      "sku": "DR-405",
+      "name": "فستان سهرة",
+      "category": "فساتين",
+      "on_hand": 186,
+      "cost": 950.0,
+      "tied_capital": 176700.0,
+      "last_sale": "2026-03-27",
+      "days_since": 246,
+      "units_sold": 202,
+      "revenue": 397303.5,
+      "profit": 205403.5
+    },
+    {
+      "sku": "JK-503",
+      "name": "جاكيت بومبر",
+      "category": "جاكيتات",
+      "on_hand": 186,
+      "cost": 580.0,
+      "tied_capital": 107880.0,
+      "last_sale": "2026-02-27",
+      "days_since": 274,
+      "units_sold": 202,
+      "revenue": 252298.0,
+      "profit": 135138.0
+    },
+    {
+      "sku": "AB-602",
+      "name": "عباية مطرزة",
+      "category": "عبايات",
+      "on_hand": 186,
+      "cost": 520.0,
+      "tied_capital": 96720.0,
+      "last_sale": "2026-02-28",
+      "days_since": 273,
+      "units_sold": 114,
+      "revenue": 130986.0,
+      "profit": 71706.0
+    },
+    {
+      "sku": "FW-903",
+      "name": "حذاء بكعب",
+      "category": "أحذية",
+      "on_hand": 130,
+      "cost": 430.0,
+      "tied_capital": 55900.0,
+      "last_sale": "2026-04-28",
+      "days_since": 214,
+      "units_sold": 344,
+      "revenue": 229943.3500000001,
+      "profit": 82023.35
+    },
+    {
+      "sku": "BG-802",
+      "name": "حقيبة يد",
+      "category": "شنط",
+      "on_hand": 105,
+      "cost": 380.0,
+      "tied_capital": 39900.0,
+      "last_sale": "2026-03-28",
+      "days_since": 245,
+      "units_sold": 200,
+      "revenue": 118961.4,
+      "profit": 42961.4
+    },
+    {
+      "sku": "SH-202",
+      "name": "قميص كتان",
+      "category": "قمصان",
+      "on_hand": 123,
+      "cost": 265.0,
+      "tied_capital": 32595.0,
+      "last_sale": "2026-04-27",
+      "days_since": 215,
+      "units_sold": 233,
+      "revenue": 133256.84999999998,
+      "profit": 71511.84999999999
+    },
+    {
+      "sku": "AC-1002",
+      "name": "نظارة شمس",
+      "category": "إكسسوارات",
+      "on_hand": 189,
+      "cost": 95.0,
+      "tied_capital": 17955.0,
+      "last_sale": "2026-04-28",
+      "days_since": 214,
+      "units_sold": 116,
+      "revenue": 30867.750000000004,
+      "profit": 19847.75
+    }
+  ],
+  "tied_capital": 527650.0,
+  "categories": {
+    "فساتين": {
+      "revenue": 2903008.45,
+      "profit": 1540048.45
+    },
+    "طرح وأوشحة": {
+      "revenue": 454628.4,
+      "profit": 277333.4
+    },
+    "جاكيتات": {
+      "revenue": 2437435.05,
+      "profit": 1179215.05
+    },
+    "تيشيرتات": {
+      "revenue": 743555.25,
+      "profit": 397155.25
+    },
+    "بناطيل": {
+      "revenue": 1701566.5,
+      "profit": 919586.5
+    },
+    "قمصان": {
+      "revenue": 804781.2,
+      "profit": 429356.2
+    },
+    "عبايات": {
+      "revenue": 1042545.95,
+      "profit": 567045.95
+    },
+    "أحذية": {
+      "revenue": 913544.25,
+      "profit": 340914.25
+    },
+    "إكسسوارات": {
+      "revenue": 106280.45,
+      "profit": 73004.45
+    },
+    "شنط": {
+      "revenue": 498500.8,
+      "profit": 191200.8
+    }
+  },
+  "channels": {
+    "فرع": {
+      "gross": 7749049.6,
+      "returns": 349841.35
+    },
+    "أونلاين": {
+      "gross": 4531234.05,
+      "returns": 324596.0
+    }
+  },
+  "sample_data": true
+}

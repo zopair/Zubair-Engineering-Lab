@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-06T12:43:04",
+  "files": {
+    "customers_feb.csv": {
+      "rows": 2000,
+      "columns": [
+        "city",
+        "email",
+        "name",
+        "phone"
+      ]
+    },
+    "customers_jan.xlsx": {
+      "rows": 2028,
+      "columns": [
+        "city",
+        "email",
+        "name",
+        "phone"
+      ]
+    },
+    "customers_mar.xlsx": {
+      "rows": 1972,
+      "columns": [
+        "city",
+        "email",
+        "name",
+        "phone"
+      ]
+    }
+  },
+  "totals": {
+    "rows_read": 6000,
+    "clean": 4851,
+    "incomplete": 549,
+    "duplicates": 600
+  },
+  "sample_data": true,
+  "seconds": 2.62
+}

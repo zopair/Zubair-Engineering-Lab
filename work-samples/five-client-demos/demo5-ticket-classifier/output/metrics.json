@@ -1,0 +1,243 @@
+{
+  "trained_at": "2026-12-06 12:54",
+  "model": "TF-IDF (word 1-2 + char_wb 2-5) + LogisticRegression",
+  "data": {
+    "total_tickets": 1500,
+    "train_phrasings": 1050,
+    "unseen_phrasings": 450,
+    "categories": {
+      "billing": 216,
+      "account": 75,
+      "returns": 165,
+      "technical": 257,
+      "delivery": 200,
+      "product": 137
+    },
+    "sample_data": true
+  },
+  "random_split": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "account": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "billing": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "delivery": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "product": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "returns": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      },
+      "technical": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0
+      }
+    },
+    "support": {
+      "account": 15,
+      "billing": 43,
+      "delivery": 40,
+      "product": 28,
+      "returns": 33,
+      "technical": 51
+    },
+    "mean_confidence": 0.9653,
+    "low_confidence_share": 0.0,
+    "confusion_matrix": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        43,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        40,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        28,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        33,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        51
+      ]
+    ],
+    "labels": [
+      "account",
+      "billing",
+      "delivery",
+      "product",
+      "returns",
+      "technical"
+    ],
+    "errors": 0,
+    "n": 210
+  },
+  "unseen_phrasings": {
+    "accuracy": 0.7289,
+    "macro_f1": 0.7157,
+    "per_class": {
+      "account": {
+        "precision": 0.4691,
+        "recall": 0.9744,
+        "f1-score": 0.6333
+      },
+      "billing": {
+        "precision": 0.6842,
+        "recall": 0.2857,
+        "f1-score": 0.4031
+      },
+      "delivery": {
+        "precision": 0.7553,
+        "recall": 0.8161,
+        "f1-score": 0.7845
+      },
+      "product": {
+        "precision": 0.6747,
+        "recall": 0.9825,
+        "f1-score": 0.8
+      },
+      "returns": {
+        "precision": 0.7821,
+        "recall": 1.0,
+        "f1-score": 0.8777
+      },
+      "technical": {
+        "precision": 1.0,
+        "recall": 0.6609,
+        "f1-score": 0.7958
+      }
+    },
+    "support": {
+      "account": 39,
+      "billing": 91,
+      "delivery": 87,
+      "product": 57,
+      "returns": 61,
+      "technical": 115
+    },
+    "mean_confidence": 0.5109,
+    "low_confidence_share": 0.4156,
+    "confusion_matrix": [
+      [
+        38,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        26,
+        22,
+        27,
+        16,
+        0
+      ],
+      [
+        16,
+        0,
+        71,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        56,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        61,
+        0
+      ],
+      [
+        27,
+        12,
+        0,
+        0,
+        0,
+        76
+      ]
+    ],
+    "labels": [
+      "account",
+      "billing",
+      "delivery",
+      "product",
+      "returns",
+      "technical"
+    ],
+    "errors": 122,
+    "n": 450
+  },
+  "cross_validation": {
+    "folds": 5,
+    "accuracy_mean": 1.0,
+    "accuracy_std": 0.0,
+    "scores": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "seconds": 1.37
+}
