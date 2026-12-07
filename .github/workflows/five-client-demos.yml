@@ -37,6 +37,11 @@ jobs:
         run: |
           npm ci
           npm test
+      - name: Verify Scotia eCom+ membership payment domain
+        working-directory: work-samples/five-client-demos/scotia-ecomplus-membership
+        run: |
+          node --check --input-type=module < app.js
+          node --test tests/payment-domain.test.mjs
       - name: Verify Matgar Plus CSV parser
         working-directory: work-samples/five-client-demos/matgar-plus
         run: node test.js
