@@ -6,7 +6,7 @@ on:
       - "work-samples/five-client-demos/**"
       - ".github/workflows/five-client-demos.yml"
   push:
-    branches: [work/five-client-ready-demos, work/scotia-ecomplus-membership-demo]
+    branches: [work/five-client-ready-demos]
     paths:
       - "work-samples/five-client-demos/**"
       - ".github/workflows/five-client-demos.yml"
