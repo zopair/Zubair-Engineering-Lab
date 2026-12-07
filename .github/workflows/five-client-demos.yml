@@ -6,7 +6,7 @@ on:
       - "work-samples/five-client-demos/**"
       - ".github/workflows/five-client-demos.yml"
   push:
-    branches: [work/five-client-ready-demos]
+    branches: [work/five-client-ready-demos, work/scotia-ecomplus-membership-demo]
     paths:
       - "work-samples/five-client-demos/**"
       - ".github/workflows/five-client-demos.yml"
@@ -37,7 +37,7 @@ jobs:
         run: |
           npm ci
           npm test
-      - name: Verify Matgar Plus CSV parser
+      - name: Verify Scotia eCom+ membership payment domain\n        working-directory: work-samples/five-client-demos/scotia-ecomplus-membership\n        run: node --test tests/payment-domain.test.mjs\n      - name: Verify Matgar Plus CSV parser
         working-directory: work-samples/five-client-demos/matgar-plus
         run: node test.js
       - name: Verify browser overview
