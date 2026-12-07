@@ -1,0 +1,12 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {createOrder,applyGatewayEvent} from "../payment-domain.mjs";
+const member={purchaseType:"delegate",memberType:"member",fullName:"Alex Morgan",email:"alex@example.org",quantity:2,memberId:"MEM-2048"};
+test("calculates member delegate total in USD",()=>assert.equal(createOrder(member).total,700));
+test("uses non-member delegate rate",()=>assert.equal(createOrder({...member,memberType:"nonmember",quantity:1}).total,475));
+test("uses selected sponsorship package price",()=>assert.equal(createOrder({...member,purchaseType:"sponsor",sponsorTier:"gold",quantity:1}).total,3000));
+test("rejects invalid email and out-of-range quantity",()=>{assert.throws(()=>createOrder({...member,email:"invalid"}),/valid email/);assert.throws(()=>createOrder({...member,quantity:21}),/between 1 and 20/);});
+test("confirmed member payment creates invoice and PMPro update action",()=>{const r=applyGatewayEvent(createOrder(member,"CONG-00001"),{eventId:"evt-1",transactionId:"txn-1",status:"paid"});assert.equal(r.order.status,"paid");assert.equal(r.invoice.total,700);assert.equal(r.membershipAction,"update_pmpro_membership");});
+test("non-member payment records registration without changing PMPro",()=>{const r=applyGatewayEvent(createOrder({...member,memberType:"nonmember"}),{eventId:"evt-2",transactionId:"txn-2",status:"paid"});assert.equal(r.membershipAction,"record_congress_registration");});
+test("failed payment creates no invoice and leaves membership unchanged",()=>{const r=applyGatewayEvent(createOrder(member),{eventId:"evt-3",transactionId:"txn-3",status:"failed"});assert.equal(r.order.status,"failed");assert.equal(r.invoice,null);assert.equal(r.membershipAction,"none");});
+test("duplicate gateway event is idempotently ignored",()=>{const o=createOrder(member);const e={eventId:"evt-4",transactionId:"txn-4",status:"paid"};const first=applyGatewayEvent(o,e);const second=applyGatewayEvent(first.order,e,first.ledger);assert.equal(second.duplicate,true);assert.equal(second.invoice,null);assert.equal(second.ledger.length,1);});
