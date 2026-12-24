@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:05:14+00:00",
+  "generated_at": "2026-12-24T13:54:23+00:00",
   "jobs": [
     {
       "id": "1700e0e8ac67077b10d2",
@@ -26249,7 +26249,7 @@
       "application_url": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api",
       "published_at": "2026-12-01T23:28:56+00:00",
       "last_verified_at": "2026-12-24T06:05:14+00:00",
-      "status": "active",
+      "status": "inactive",
       "source_credit": "Himalayas",
       "source_credit_url": "https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands?utm_source=api",
       "expiry_date": "2026-12-24T06:56:00+00:00",
@@ -64047,7 +64047,7 @@
   "sources": [
     {
       "source": "himalayas:egypt-worldwide",
-      "status": "ok",
+      "status": "cached",
       "jobs": 60,
       "verified_at": "2026-12-24T06:05:14+00:00"
     }
